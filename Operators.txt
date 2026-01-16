@@ -1,0 +1,14 @@
+Types of Operators in C : 
+i) Arithemetic Operators 
+ii) Realeational Operators 
+iii) Logical Operators 
+iv) Comparision Operators 
+
+The above are in college course , except those we can see the types of operators as : 
+i) sizeof Operator - sizeof is much used in the C programming language.
+It is a compile-time unary operator which can be used to compute the size of its operand.
+The result of sizeof is of the unsigned integral type which is usually denoted by size_t.
+ii) dot(.) - Dot operator is used to access some properties from an object , such as if i make an object like : obj = {age: 25} then obj.age refers to 25 (However the following is not the syntax of C, we have just took it for example purpose) 
+iii) cast Operators : Cast operators convert one data type to another. For example, int(2.2000) would return 2.
+iv) addressof(&) and Deference(*) operator - The & operator gives you the memory address of a variable.
+Deference operator : The * operator is used to access the value stored at a memory address. 
